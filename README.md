@@ -35,6 +35,4 @@ python3 gompertz_fit.py
 
 ## Research Purposes
 
-This project was developed as part of the IST 557 Data Mining course at Penn State University (PSU) during the Fall 2025 semester. The primary research objective is to explore and compare Maximum Likelihood Estimation (MLE) and Non-linear Least Squares (NLS) methods for fitting the Gompertz growth model to empirical data. The Gompertz model, characterized by its S-shaped curve, is widely used in biology, epidemiology, economics, and technology forecasting to describe growth processes that exhibit an initial slow start, rapid acceleration, and eventual saturation.
-
-Through this implementation, students and researchers investigate the mathematical foundations of parameter estimation, examine the behavior of iterative optimization algorithms under bounded constraints, and assess the robustness of parameter recovery in the presence of noise. The project emphasizes practical applications of data mining techniques, including model selection, goodness-of-fit evaluation, and the interpretation of statistical outputs such as parameter standard errors and confidence intervals. By working with synthetic data that mimics real-world growth patterns, this project bridges theoretical statistical concepts with hands-on computational practice, fostering a deeper understanding of how non-linear models capture complex phenomena in scientific and industrial domains.
+Designed for research purposes in statistical modeling and parameter estimation techniques. Penn State University (PSU), IST 557 Data Mining. Fall 2025.
