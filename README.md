@@ -1,6 +1,6 @@
 # Gompertz Model Fitting
 
-This project implements parameter estimation for the Gompertz growth model using Maximum Likelihood Estimation (MLE) and Non-linear Least Squares optimization methods to analyze nonlinear growth patterns.
+This project implements parameter estimation for the Gompertz growth model using Maximum Likelihood Estimation (MLE) and Non-linear Least Squares optimization methods. It analyzes nonlinear growth patterns across diverse scientific domains including biology, epidemiology, economics, and technology adoption while comparing statistical approaches for precise parameter estimation and rigorous empirical model validation.
 
 ## Capabilities
 
